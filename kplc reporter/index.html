@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KPLC -Report Power Issues</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <body>
+
+
+  <body style="font-family: Arial, sans-serif; margin: 0; background-color: #F3F4F6; color: #1E293B;">
+
+    
+  </body>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f0f4f8;
+    }
+
+    .navbar {
+      background-color: #002f6c;
+      padding: 15px 30px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .navbar ul li a.active {
+      font-weight: bold;
+      border-bottom: 2px solid #ffc72c;
+    }
+
+    .home-section {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 40px;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .form-side, .info-side {
+      background: white;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      flex: 1;
+      min-width: 320px;
+      max-width: 500px;
+    }
+
+    h2 {
+      color: #002f6c;
+      margin-top: 0;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 500;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #ffc72c;
+      border: none;
+      color: #002f6c;
+      font-weight: bold;
+      margin-top: 20px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #e6b800;
+    }
+
+    .info-side p {
+      font-size: 1.1rem;
+      color: #333;
+      margin-top: 0;
+    }
+
+    @media (max-width: 768px) {
+      .home-section {
+        flex-direction: column;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+  <img src="assets/images/logo.png" alt="Kenya Power" class="nav-logo" />
+</div>
+
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+<section class="home-section">
+  <div class="form-wrapper">
+    <h2>Report a Power Issue</h2>
+
+   <form action="https://formsubmit.co/franckmutugi40@gmail.com" method="POST" enctype="multipart/form-data">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_redirect" value="https://kplc-power-reporter.netlify.app/thankyou.html">
+
+  <label for="name">Full Name</label>
+  <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone" name="phone" placeholder="+254 7..." required />
+
+  <label for="issue">Select Problem</label>
+  <select id="issue" name="issue" required>
+    <option value="" disabled selected>Select an issue</option>
+    <option value="broken_pole">Broken Pole</option>
+    <option value="sagging_pole">Sagging Pole</option>
+    <option value="broken_conductors">Broken Conductors</option>
+    <option value="power_failure">Power Failure</option>
+    <option value="low_voltage">Low Voltage</option>
+    <option value="high_voltage">High Voltage</option>
+    <option value="other">Other</option>
+  </select>
+
+  <label for="description">Describe issue (optional)</label>
+  <input type="text" id="description" name="description" placeholder="Describe issue (optional)" />
+
+  <label for="location">Your Location</label>
+  <input type="text" id="location" name="location" placeholder="Location (auto or manual)" readonly />
+  <button type="button" onclick="getLocation()">Get Location</button>
+
+  <label for="photo">Upload Photo:</label>
+  <input type="file" id="photo" name="attachment" accept="image/*" />
+
+  <button type="submit">Submit Report</button>
+</form>
+
+
+
+  </div>
+
+ 
+</section>
+
+
+   <footer>
+  <div class="footer-content">
+    
+    <img src="assets/images/logo.png" alt="Kenya Power " class="footer-logo" />
+
+    
+    <p>
+      <img src="assets/images/icons/phone.jpeg" alt="Phone Icon" class="icon" />
+      <a href="tel:+254715683798">0712 565 080</a>
+    </p>
+    <p>
+      <img src="assets/images/icons/mail.jpeg" alt="Email Icon" class="icon" />
+      <a href="mailto:franckmutugi40@gmail.com">franckmutugi40@gmail.com</a>
+    </p>
+    <p>
+    <img src="assets/images/icons/facebook.jpeg" alt="Facebook Icon" class="icon" />
+      <a href="https://facebook.com/Kenya Power Care" target="_blank">@Kenyapower</a>
+    </p>
+    <p>
+      <img src="assets/images/icons/instagram.jpeg" alt="Instagram Icon" class="icon" />
+      <a href="https://instagram.com/Kenyapower" target="_blank">@Kenyapower</a>
+    </p>
+  </div>
+
+  <p class="copyright">
+    &copy; 2025 Kenya Power Reporter. <br>All rights reserved.
+  </p>
+</footer>
+ </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('success') === 'true') {
+    document.getElementById('formMessage').textContent = 'Report sent successfully';
+  }
+</script>
